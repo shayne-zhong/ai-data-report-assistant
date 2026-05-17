@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.venv
+.deps
+.pip-temp
+.env
+storage/uploads
+storage/exports
+uploads/*
+!uploads/.gitkeep
